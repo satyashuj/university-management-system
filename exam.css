@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+    background: #eef2ff;
+    margin: 0;
+}
+
+header {
+    background: #283593;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu {
+    background: #3f51b5;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: #fff;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: #5c6bc0;
+}
+
+.content {
+    padding: 20px;
+}
+
+button {
+    background: #283593;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+table {
+    width: 90%;
+    background: white;
+    border-collapse: collapse;
+    margin: 15px auto;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}

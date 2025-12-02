@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Schedule</title>
+    <link rel="stylesheet" href="exam.css">
+</head>
+<body>
+
+<header><h2>Exam Schedule</h2></header>
+
+<nav class="menu">
+    <a href="exam-schedule.html">Schedule</a>
+    <a href="exam-results.html">Results</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <button onclick="addExam()">+ Add Exam</button>
+
+    <h3>Upcoming Exams</h3>
+    <table>
+        <tr><th>Subject</th><th>Date</th><th>Time</th><th>Action</th></tr>
+        <tbody id="exam-table"></tbody>
+    </table>
+</section>
+
+<script src="exam.js"></script>
+<script>loadExams();</script>
+
+</body>
+</html>

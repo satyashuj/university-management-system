@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Dashboard</title>
+    <style>
+        body{
+            background:#e8f0ff;
+            font-family: Arial;
+            margin:0;
+            text-align:center;
+        }
+        h2{
+            background:#003b72;
+            color:white;
+            padding:15px;
+            margin:0;
+        }
+        .box{
+            width:300px;
+            margin:30px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+            text-align:center;
+        }
+        button{
+            width:200px;
+            padding:10px;
+            margin-top:10px;
+            background:#003b72;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#125ecb;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Welcome 👋</h2>
+
+<div class="box">
+    <h3>Select Your Dashboard</h3>
+
+    <button onclick="location.href='admin/admin-dashboard.html'">Admin Dashboard</button><br>
+    <button onclick="location.href='student/student-dashboard.html'">Student Dashboard</button><br>
+    <button onclick="location.href='faculty/faculty-dashboard.html'">Faculty Dashboard</button><br>
+    <button onclick="location.href='library/library-dashboard.html'">Librarian Dashboard</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faculty - Mark Attendance</title>
+    <link rel="stylesheet" href="faculty.css">
+</head>
+<body>
+
+<header>
+    <h2>Faculty Panel – Mark Attendance</h2>
+</header>
+
+<nav class="menu">
+    <a href="faculty-dashboard.html">Dashboard</a>
+    <a href="faculty-attendance.html">Mark Attendance</a>
+    <a href="faculty-students.html">Student Marks</a>
+    <a href="index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Student Attendance List</h3>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Roll No.</th>
+            <th>Status</th>
+        </tr>
+
+        <tbody id="att-table"></tbody>
+    </table>
+</section>
+
+<script>
+let studentsList = [
+    {name: "Rahul", roll: "CS2025001"},
+    {name: "Anjali", roll: "CS2025002"},
+    {name: "Riya", roll: "CS2025003"}
+];
+
+let attendance = {};
+
+function loadAttendance() {
+    let rows = "";
+    studentsList.forEach((s, i) => {
+        rows += `
+        <tr>
+            <td>${s.name}</td>
+            <td>${s.roll}</td>
+            <td>
+                <button onclick="markPresent(${i})">Present</button>
+                <button onclick="markAbsent(${i})">Absent</button>
+            </td>
+        </tr>`;
+    });
+    document.getElementById("att-table").innerHTML = rows;
+}
+
+function markPresent(i) {
+    attendance[studentsList[i].roll] = "Present";
+    alert(studentsList[i].name + " marked Present");
+}
+
+function markAbsent(i) {
+    attendance[studentsList[i].roll] = "Absent";
+    alert(studentsList[i].name + " marked Absent");
+}
+
+window.onload = loadAttendance;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Entry</title>
+    <link rel="stylesheet" href="faculty.css">
+</head>
+<body>
+
+<header><h2>Student Marks</h2></header>
+
+<nav class="menu">
+    <a href="faculty-dashboard.html">Dashboard</a>
+    <a href="faculty-attendance.html">Mark Attendance</a>
+    <a href="faculty-students.html">Student Marks</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Enter Marks</h3>
+    <table>
+        <tr><th>Name</th><th>Roll</th><th>Marks</th><th>Action</th></tr>
+        <tbody id="mark-table"></tbody>
+    </table>
+</section>
+
+<script src="faculty.js"></script>
+<script>loadMarks();</script>
+
+</body>
+</html>

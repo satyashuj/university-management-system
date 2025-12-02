@@ -1,0 +1,95 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #dfe9ff, #f5f7ff);
+    margin: 0;
+}
+
+header {
+    background: #003b72;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu {
+    background: rgba(0, 86, 160, 0.9);
+    padding: 10px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+.menu a {
+    color: white;
+    padding: 12px;
+    margin: 0 5px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #0b7fe8;
+}
+
+.content {
+    padding: 20px;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+/* Glass Cards */
+.card, .chart-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 18px;
+    padding: 15px 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    backdrop-filter: blur(10px);
+}
+
+.card h3 {
+    margin-bottom: 5px;
+    color: #003b72;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+    color: #0b7fe8;
+}
+
+/* Old table styles (for manage pages) */
+table {
+    width: 90%;
+    background: white;
+    border-collapse: collapse;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #d0d0d0;
+    padding: 10px;
+}
+
+button {
+    background: #003b72;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    margin-bottom: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

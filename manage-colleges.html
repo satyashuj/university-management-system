@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Colleges</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header><h2>Manage Colleges</h2></header>
+
+<nav class="menu">
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="manage-students.html">Manage Students</a>
+    <a href="manage-faculty.html">Manage Faculty</a>
+    <a href="manage-courses.html">Manage Courses</a>
+    <a href="manage-colleges.html">Manage Colleges</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <button onclick="addCollege()">+ Add College</button>
+    <h3>Colleges List</h3>
+
+    <table>
+        <tr>
+            <th>College Name</th>
+            <th>Location</th>
+            <th>Action</th>
+        </tr>
+        <tbody id="college-table"></tbody>
+    </table>
+</section>
+
+<script src="admin.js"></script>
+<script>loadColleges();</script>
+
+</body>
+</html>

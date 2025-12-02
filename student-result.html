@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<header><h2>Result</h2></header>
+
+<nav class="menu">
+    <a href="student-dashboard.html">Dashboard</a>
+    <a href="student-profile.html">Profile</a>
+    <a href="student-attendance.html">Attendance</a>
+    <a href="student-result.html">Result</a>
+    <a href="student-fees.html">Fees</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Marks & Performance</h3>
+    <table>
+        <tr><th>Subject</th><th>Marks</th><th>Status</th></tr>
+        <tbody id="result-table"></tbody>
+    </table>
+</section>
+
+<script src="student.js"></script>
+<script>
+loadResults();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    background: #eef5ff;
+    margin: 0;
+}
+
+header {
+    background: #004ba0;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.menu {
+    background: #002f6c;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: #125ecb;
+}
+
+.content {
+    padding: 20px;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}

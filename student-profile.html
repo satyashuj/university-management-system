@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<header><h2>Profile</h2></header>
+
+<nav class="menu">
+    <a href="student-dashboard.html">Dashboard</a>
+    <a href="student-profile.html">Profile</a>
+    <a href="student-attendance.html">Attendance</a>
+    <a href="student-result.html">Result</a>
+    <a href="student-fees.html">Fees</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Student Information</h3>
+    <table>
+        <tr><td>Name:</td><td id="name"></td></tr>
+        <tr><td>Roll No:</td><td id="roll"></td></tr>
+        <tr><td>Course:</td><td id="course"></td></tr>
+        <tr><td>Email:</td><td id="email"></td></tr>
+    </table>
+</section>
+
+<script src="student.js"></script>
+<script>
+loadProfile();
+</script>
+
+</body>
+</html>

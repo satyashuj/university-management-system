@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Books</title>
+    <link rel="stylesheet" href="library.css">
+</head>
+<body>
+
+<header><h2>Books Management</h2></header>
+
+<nav class="menu">
+    <a href="library-dashboard.html">Dashboard</a>
+    <a href="library-books.html">Books</a>
+    <a href="library-issue.html">Issue/Return</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <button onclick="addBook()">+ Add Book</button>
+    <h3>Book List</h3>
+    <table>
+        <tr><th>Book Name</th><th>Author</th><th>Status</th><th>Action</th></tr>
+        <tbody id="books-table"></tbody>
+    </table>
+</section>
+
+<script src="library.js"></script>
+<script>loadBooks();</script>
+
+</body>
+</html>

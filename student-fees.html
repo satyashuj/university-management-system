@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fees</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<header><h2>Fees Status</h2></header>
+
+<nav class="menu">
+    <a href="student-dashboard.html">Dashboard</a>
+    <a href="student-profile.html">Profile</a>
+    <a href="student-attendance.html">Attendance</a>
+    <a href="student-result.html">Result</a>
+    <a href="student-fees.html">Fees</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Fee Details</h3>
+    <p id="fees-info"></p>
+    <button onclick="payFees()">Pay Now</button>
+</section>
+
+<script src="student.js"></script>
+<script>
+loadFees();
+</script>
+
+</body>
+</html>

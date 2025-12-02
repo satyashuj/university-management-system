@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<header><h2>Attendance</h2></header>
+
+<nav class="menu">
+    <a href="student-dashboard.html">Dashboard</a>
+    <a href="student-profile.html">Profile</a>
+    <a href="student-attendance.html">Attendance</a>
+    <a href="student-result.html">Result</a>
+    <a href="student-fees.html">Fees</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Attendance Record</h3>
+    <table>
+        <tr><th>Subject</th><th>Present</th><th>Total</th><th>Percentage</th></tr>
+        <tbody id="attendance-table"></tbody>
+    </table>
+</section>
+
+<script src="student.js"></script>
+<script>
+loadAttendance();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Results</title>
+    <link rel="stylesheet" href="exam.css">
+</head>
+<body>
+
+<header><h2>Exam Results</h2></header>
+
+<nav class="menu">
+    <a href="exam-schedule.html">Schedule</a>
+    <a href="exam-results.html">Results</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <button onclick="addResult()">+ Add Result</button>
+
+    <h3>Declared Results</h3>
+    <table>
+        <tr><th>Subject</th><th>Marks</th><th>Status</th><th>Action</th></tr>
+        <tbody id="result-table"></tbody>
+    </table>
+</section>
+
+<script src="exam.js"></script>
+<script>loadResults();</script>
+
+</body>
+</html>

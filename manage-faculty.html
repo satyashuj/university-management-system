@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Faculty</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header><h2>Manage Faculty</h2></header>
+
+<nav class="menu">
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="manage-students.html">Manage Students</a>
+    <a href="manage-faculty.html">Manage Faculty</a>
+    <a href="manage-courses.html">Manage Courses</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <button onclick="addFaculty()">+ Add Faculty</button>
+    <h3>Faculty List</h3>
+    <table>
+        <tr><th>Name</th><th>Subject</th><th>Action</th></tr>
+        <tbody id="faculty-table"></tbody>
+    </table>
+</section>
+
+<script src="admin.js"></script>
+<script>loadFaculty();</script>
+
+</body>
+</html>

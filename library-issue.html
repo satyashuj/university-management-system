@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Issue/Return Books</title>
+    <link rel="stylesheet" href="library.css">
+</head>
+<body>
+
+<header><h2>Issue & Return</h2></header>
+
+<nav class="menu">
+    <a href="library-dashboard.html">Dashboard</a>
+    <a href="library-books.html">Books</a>
+    <a href="library-issue.html">Issue/Return</a>
+    <a href="../index.html">Logout</a>
+</nav>
+
+<section class="content">
+    <h3>Issued Books</h3>
+    <table>
+        <tr><th>Book</th><th>Student Roll</th><th>Action</th></tr>
+        <tbody id="issue-table"></tbody>
+    </table>
+</section>
+
+<script src="library.js"></script>
+<script>loadIssued();</script>
+
+</body>
+</html>
